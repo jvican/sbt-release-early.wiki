@@ -4,7 +4,7 @@ This wiki explains the steps to release your Scala projects for the most common
 CIs ([Travis](travis), [Drone](drone), ...) and publishers ([Bintray](bintray),
 [Sonatype](sonatype), ...). `sbt-release-early` is an opinionated plugin. To get
 an idea of the underlying philosophy, read [the philosophy
-section](Philosophy.md).
+section](Essential:-the-Philosophy).
 
 These docs are maintained by the community. If you find a typo, think that a
 section lacks detail, or believe that one part of the software is not properly
@@ -27,8 +27,8 @@ A publisher is the underlying infrastructure that publishes your artifacts and
 makes them accessible to other users in the Internet. The most common and the
 recommended publisher is [Sonatype](sonatype).
 
-1. [How to release with Sonatype](intra-sonatype) \[**RECOMMENDED**\].
-1. [How to release with Bintray](intra-bintray).
+1. [How to release with Sonatype](How-to-release-with-Sonatype) \[**RECOMMENDED**\].
+1. [How to release with Bintray](How-to-release-with-Bintray).
 
 ### Continuous Integration (CIs)
 
@@ -39,9 +39,6 @@ those that need to run their own infrastructure in powerful machines.
 1. [How to release in Drone](Drone.md).
 1. [How to release in Travis](Travis.md).
 
-[intra-philosophy]: Essential:-the-Philosophy
-[intra-bintray]: How-to-release-with-Bintray
-[intra-sonatype]: How-to-release-with-Sonatype
 [travis]: https://travis-ci.org
 [drone]: https://github.com/drone/drone
 [bintray]: https://bintray.com
