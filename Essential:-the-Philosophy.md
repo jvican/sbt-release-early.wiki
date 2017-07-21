@@ -1,3 +1,14 @@
+## In a nutshell
+
+Every time you *push a commit* to a branch, `sbt-release-early` will release an
+artifact with a version derived from the git metadata (version and distance from
+last git tag). For example, `0.3.0+10-4f489199`, where `10` is the distance
+and the suffix is the commit hash.
+
+Every time you *push a tag* to a branch, `sbt-release-early` will release an
+artifact with that tag version. This feature is usually used to cut final releases,
+for example, `v0.1.0`.
+
 ## Why this way
 
 `sbt-release-early` takes a distinct approach to releases.
