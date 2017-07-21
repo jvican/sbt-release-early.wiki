@@ -31,7 +31,7 @@ dangerous that what it already is.
 
 ### Version schema
 
-The version lingo is extracted from the [Semantic Versioning document](semver).
+The version lingo is extracted from the [Semantic Versioning document](http://semver.org/).
 
 This documentation and this plugin assumes that:
 * Version numbers are **final** if they **only** consist of a MAJOR, MINOR and PATCH VERSION.
@@ -58,8 +58,6 @@ depending on the time they resolve/update them.
 the appropriate version.
 
 The use of snapshots is no longer justified with `sbt-release-early` and sbt plugins like
-[sbt-dynver](sbtdynver) that derive automatic versions from git invariants.
-`sbt-release-early` keeps your builds **faster and more reproducible**.
-
-[sbtdynver]: https://github.com/dwijnand/sbt-dynver
-[semver]: http://semver.org/
+[sbt-dynver](https://github.com/dwijnand/sbt-dynver) that derive automatic
+versions from git invariants.  `sbt-release-early` keeps your builds **faster
+and more reproducible**.
