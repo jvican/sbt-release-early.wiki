@@ -9,6 +9,8 @@ CIs ([Travis](travis), [Drone](drone), ...) and publishers ([Bintray](bintray),
 [Sonatype](sonatype), ...). The goal is to provide self-contained instructions
 that help beginners and advanced users alike share their software.
 
+### Fix the docs
+
 These docs are maintained by the community. If you find a typo, think that a
 section lacks detail, or believe that one part of the software is not properly
 explained, you're encouraged to fix it yourself and make the experience of
@@ -16,6 +18,8 @@ reading the docs better for newcomers. Just click on the **Edit** button as
 illustrated in this screenshot:
 
 ![Image showing where to edit this wiki](edit-scalacenter-wiki.png)
+
+### Ask questions
 
 Do you have any questions about these docs or the plugin?
 
