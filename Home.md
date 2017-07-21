@@ -42,12 +42,10 @@ those that need to run their own infrastructure in powerful machines.
 [intra-philosophy]: Essential:-the-Philosophy
 [intra-bintray]: How-to-release-with-Bintray
 [intra-sonatype]: How-to-release-with-Sonatype
-
 [travis]: https://travis-ci.org
 [drone]: https://github.com/drone/drone
 [bintray]: https://bintray.com
 [sonatype]: http://central.sonatype.org/
-
 [gitter]: https://gitter.im/scalacenter/sbt-release-early
 [newissue]: https://github.com/scalacenter/sbt-release-early/issues/new
 [readme]: https://github.com/scalacenter/sbt-release-early/blob/master/README.md
