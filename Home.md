@@ -9,6 +9,15 @@ CIs ([Travis](travis), [Drone](drone), ...) and publishers ([Bintray](bintray),
 [Sonatype](sonatype), ...). The goal is to provide self-contained instructions
 that help beginners and advanced users alike share their software.
 
+The installation steps are explained in the [README](readme).
+
+### Ask questions
+
+Do you have any questions about these docs or the plugin?
+
+1. Ask in [our Gitter channel](gitter); or
+1. [Open a detailed ticket](newissue).
+
 ### Fix the docs
 
 These docs are maintained by the community. If you find a typo, think that a
@@ -18,13 +27,6 @@ reading the docs better for newcomers. Just click on the **Edit** button as
 illustrated in this screenshot:
 
 ![Image showing where to edit this wiki](edit-scalacenter-wiki.png)
-
-### Ask questions
-
-Do you have any questions about these docs or the plugin?
-
-1. Ask in [our Gitter channel](gitter); or
-1. [Open a detailed ticket](newissue).
 
 ## Howto's
 
