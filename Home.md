@@ -27,8 +27,8 @@ A publisher is the underlying infrastructure that publishes your artifacts and
 makes them accessible to other users in the Internet. The most common and the
 recommended publisher is [Sonatype](sonatype).
 
-1. [How to release with Sonatype](Sonatype.md) \[**RECOMMENDED**\].
-1. [How to release with Bintray](Bintray.md).
+1. [How to release with Sonatype](intra-sonatype) \[**RECOMMENDED**\].
+1. [How to release with Bintray](intra-bintray).
 
 ### Continuous Integration (CIs)
 
@@ -39,18 +39,15 @@ those that need to run their own infrastructure in powerful machines.
 1. [How to release in Drone](Drone.md).
 1. [How to release in Travis](Travis.md).
 
-## Credits
+[intra-philosophy]: Essential:-the-Philosophy
+[intra-bintray]: How-to-release-with-Bintray
+[intra-sonatype]: How-to-release-with-Sonatype
 
-This is a Scala Center project, originally created by [jvican](jvican) and that
-powers the [Scala Platform](platform.scala-lang.org) sbt plugin. If you find it
-useful, give the Center a shout-out in our [official Twitter
-account](scalacentertwitter) or let us know in [our Gitter
-channel](scalacentergitter).
-
+[travis]: https://travis-ci.org
+[drone]: https://github.com/drone/drone
+[bintray]: https://bintray.com
 [sonatype]: http://central.sonatype.org/
-[jvican]: https://github.com/jvican
-[scalacentertwitter]: https://twitter.com/scala_lang
+
 [gitter]: https://gitter.im/scalacenter/sbt-release-early
-[scalacentergitter]: https://gitter.im/scala/center
 [newissue]: https://github.com/scalacenter/sbt-release-early/issues/new
 [readme]: https://github.com/scalacenter/sbt-release-early/blob/master/README.md
