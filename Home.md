@@ -6,7 +6,8 @@ section](Essential:-the-Philosophy).
 
 This wiki explains the steps to release your Scala projects for the most common
 CIs ([Travis](travis), [Drone](drone), ...) and publishers ([Bintray](bintray),
-[Sonatype](sonatype), ...).
+[Sonatype](sonatype), ...). The goal is to provide self-contained instructions
+that help beginners and advanced users alike share their software.
 
 These docs are maintained by the community. If you find a typo, think that a
 section lacks detail, or believe that one part of the software is not properly
