@@ -1,7 +1,4 @@
-Welcome! :tada:
-
-As explained in the [README](readme), the goal of this Scala Center plugin is to
-make releasing easier with sbt.
+Welcome to the sbt release Wiki! :tada:
 
 This wiki explains the steps to release your Scala projects for the most common
 CIs ([Travis](travis), [Drone](drone), etc) and publishers ([Bintray](bintray),
@@ -24,21 +21,31 @@ Do you have any questions about these docs or the plugin?
 
 ### Publishers
 
+A publisher is the underlying infrastructure that publishes your artifacts and
+makes them accessible to other users in the Internet. The most common and the
+recommended publisher is [Sonatype](sonatype).
+
 1. [How to release with Sonatype](Sonatype.md) \[**RECOMMENDED**\].
 1. [How to release with Bintray](Bintray.md).
 
-### CIs
+### Continuous Integration (CIs)
+
+You can use several CIs for your projects. The most common one in the Scala
+community is Travis, though there are other great alternatives like Drone for
+those that need to run their own infrastructure in powerful machines.
 
 1. [How to release in Drone](Drone.md).
 1. [How to release in Travis](Travis.md).
 
 ## Credits
 
-This is a Scala Center project, originally created by [jvican](jvican). If you
-find it useful, give the Center a shout-out in our [official Twitter
+This is a Scala Center project, originally created by [jvican](jvican) and that
+powers the [Scala Platform](platform.scala-lang.org) sbt plugin. If you find it
+useful, give the Center a shout-out in our [official Twitter
 account](scalacentertwitter) or let us know in [our Gitter
 channel](scalacentergitter).
 
+[sonatype]: http://central.sonatype.org/
 [jvican]: https://github.com/jvican
 [scalacentertwitter]: https://twitter.com/scala_lang
 [gitter]: https://gitter.im/scalacenter/sbt-release-early
