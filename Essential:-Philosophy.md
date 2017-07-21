@@ -61,3 +61,5 @@ The use of snapshots is no longer justified with `sbt-release-early` and sbt plu
 [sbt-dynver](sbtdynver) that derive automatic versions from git invariants.
 `sbt-release-early` keeps your builds **faster and more reproducible**.
 
+[sbtdynver]: https://github.com/dwijnand/sbt-dynver
+[semver]: http://semver.org/
