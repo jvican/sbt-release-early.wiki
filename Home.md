@@ -2,7 +2,7 @@ Welcome to the sbt release Wiki! :tada:
 
 `sbt-release-early` is an opinionated plugin to release Scala software in sbt.
 If you're not familiar with the underlying philosophy, read [the philosophy
-section](philosophy).
+section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-the-Philosophy).
 
 This wiki explains the steps to release your Scala projects for the most common
 CIs ([Travis](travis), [Drone](drone), ...) and publishers ([Bintray](bintray),
@@ -53,4 +53,3 @@ those that need to run their own infrastructure in powerful machines.
 [gitter]: https://gitter.im/scalacenter/sbt-release-early
 [newissue]: https://github.com/scalacenter/sbt-release-early/issues/new
 [readme]: https://github.com/scalacenter/sbt-release-early/blob/master/README.md
-[philosophy]: https://github.com/scalacenter/sbt-release-early/wiki/Essential:-the-Philosophy
