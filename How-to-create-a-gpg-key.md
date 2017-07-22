@@ -1,8 +1,8 @@
 ## Why spend time on this?
 
 No matter what publishing platform you use, it's important that you sign every
-release you cut. Signing releases help your users ensure that software has not
-been manipulated by third parties.
+release you cut. Signing releases ensure users that your software has not been
+manipulated by third parties.
 
 This process is so important that some repositories like [Maven
 Central](https://search.maven.org/) do not allow you to release software if it's
