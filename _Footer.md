@@ -6,4 +6,4 @@ Platform](https://platform.scala-lang.org) sbt plugin and several Scala Center
 projects.  If you find it useful, give the Center a shout-out in our [official
 Twitter account](https://twitter.com/scala_lang) or let us know in [our Gitter
 channel](https://gitter.im/scala/center). Your feedback is important and
-motivates us to keep working for the Scala community.
+motivates us to keep improving this plugin.
