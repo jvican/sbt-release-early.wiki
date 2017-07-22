@@ -9,7 +9,8 @@ CIs ([Travis](travis), [Drone](drone), ...) and publishers ([Bintray](bintray),
 [Sonatype](sonatype), ...). The goal is to provide self-contained instructions
 that help beginners and advanced users alike share their software.
 
-The installation steps are explained in the [README](readme).
+The installation steps are explained in the [Installation
+section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Using-the-plugin).
 
 ### Ask questions
 
