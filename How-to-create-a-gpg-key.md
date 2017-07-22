@@ -42,14 +42,14 @@ If you're stuck, [this detailed manual](https://www.gnupg.org/gph/en/manual.html
 
 ### For Windows
 
-[Read this guide](https://ssd.eff.org/en/module/how-use-pgp-window://ssd.eff.org/en/module/how-use-pgp-windows).
+[Read this guide](https://ssd.eff.org/en/module/how-use-pgp-window://ssd.eff.org/en/module/how-use-pgp-windows) and
+export your public and secret keys to ASCII files `pubring.asc` and `secring.asc` respectively.
 
 ## Steps to publish your gpg key
 
-your name or email. To release your software to Maven Central, you need to
-publish your GPG key in a directory so that others can check that it belongs to
-your. There are lots of gpg directories, but we recommend the [MIT pgp
-server](http://pgp.mit.edu/).
+To release your software to Maven Central, you need to publish your GPG key in a
+directory so that others can check that it belongs to your. There are lots of
+gpg directories, but we recommend the [MIT pgp server](http://pgp.mit.edu/).
 
 The procedure to publish your gpg public key is as follows:
 
