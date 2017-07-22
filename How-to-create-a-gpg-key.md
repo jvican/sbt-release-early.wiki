@@ -22,12 +22,13 @@ private email.
 1. Generate your key with `gpg --homedir . --gen-key` and enter your details.
 
 Now that you have created your key, let's get the ascii files that
-[sbt-pgp](https://github.com/sbt/sbt-pgp) will requires us later down the road:
+[sbt-pgp](https://github.com/sbt/sbt-pgp) will requires us later down the road.
+In the same directory as before (`ci-keys`), follow these steps:
 
 1. Export the public key out of your new key: `gpg --homedir . -a --export > pubring.asc`.
 1. Export the secret out of your new key: `gpg --homedir . -a --export-secret-keys > secring.asc`.
 
-These steps have been tested with:
+This guide has been tested with `GnuPG 2.1.21`:
 ```
 gpg (GnuPG) 2.1.21
 libgcrypt 1.7.8
