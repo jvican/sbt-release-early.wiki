@@ -1,10 +1,13 @@
+## Why spend time on this?
+
 No matter what publishing platform you use, it's important that you sign every
-release you make. Signing releases help your users ensure that software has not
+release you cut. Signing releases help your users ensure that software has not
 been manipulated by third parties.
 
-This process is so important that some repositories like Maven Central do not
-allow you to release software if it's not signed. Whether you publish to Maven
-Central or not, we **strongly encourage you** to follow this guide.
+This process is so important that some repositories like [Maven
+Central](https://search.maven.org/) do not allow you to release software if it's
+not signed. Whether you publish to Maven Central or not, we **strongly encourage
+you** to follow this guide.
 
 If you already have a personal gpg key, we recommend that you create a different
 one for publishing in your CI to minimize your risk in case it becomes exposed.
