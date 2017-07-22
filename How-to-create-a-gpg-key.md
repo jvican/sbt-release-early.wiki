@@ -11,6 +11,8 @@ you** to follow this guide.
 
 If you already have a personal gpg key, we recommend that you create a different
 one for publishing in your CI to minimize your risk in case it becomes exposed.
+If something happens to this key, it should not enable others to read your
+private email.
 
 ## Steps to create your own gpg key
 
