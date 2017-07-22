@@ -36,6 +36,7 @@ Then, the following will happen:
 
 ![jcenter](https://user-images.githubusercontent.com/2462974/27399886-89e42258-56be-11e7-8608-796a71b1db0d.png)
 
-After these manual steps are done, if gpg keys are accessible to the CI and
-`releaseEarlyEnableSyncToMaven` is true, `releaseEarly` will do their job for
-you and sync your artifact with Maven Central.
+After these manual steps, `releaseEarly` will do its job.  If gpg keys are
+accessible to the CI and `releaseEarlyEnableSyncToMaven` is true,
+synchronization to Maven Central will happen every time you execute
+`releaseEarly`.
