@@ -43,3 +43,19 @@ If you're stuck, [this detailed manual](https://www.gnupg.org/gph/en/manual.html
 ### For Windows
 
 [Read this guide](https://ssd.eff.org/en/module/how-use-pgp-window://ssd.eff.org/en/module/how-use-pgp-windows).
+
+## Steps to publish your gpg key
+
+your name or email. To release your software to Maven Central, you need to
+publish your GPG key in a directory so that others can check that it belongs to
+your. There are lots of gpg directories, but we recommend the [MIT pgp
+server](http://pgp.mit.edu/).
+
+The procedure to publish your gpg public key is as follows:
+
+1. [Visit the website](http://pgp.mit.edu).
+1. Copy-paste the contents of `pubring.asc`, produced by the previous section, in the form with a "Submit a key" header.
+1. Submit the form.
+
+Done. If there hasn't been any error, your key should be already published to
+the public gpg server.
