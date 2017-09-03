@@ -5,9 +5,10 @@ If you're not familiar with the underlying philosophy, read [the philosophy
 section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Philosophy).
 
 This wiki explains the steps to release your Scala projects for the most common
-CIs ([Travis](travis), [Drone](drone), ...) and publishers ([Bintray](bintray),
-[Sonatype](sonatype), ...). The goal is to provide self-contained instructions
-that help beginners and advanced users alike share their software.
+CIs ([Travis](https://travis-ci.org), [Drone](https://github.com/drone/drone), ...)
+and publishers ([Bintray](https://bintray.com), [Sonatype](http://central.sonatype.org/), ...).
+The goal is to provide self-contained instructions that help beginners and advanced users
+alike share their software.
 
 The installation steps are explained in the [Installation
 section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Using-the-plugin).
@@ -17,8 +18,8 @@ section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Using-
 
 Do you have any questions about these docs or the plugin?
 
-1. Ask in [our Gitter channel](gitter); or
-1. [Open a detailed ticket](newissue).
+1. Ask in [our Gitter channel](https://gitter.im/scalacenter/sbt-release-early); or
+1. [Open a detailed ticket](https://github.com/scalacenter/sbt-release-early/issues/new).
 
 ### Fix the docs
 
@@ -36,7 +37,7 @@ illustrated in this screenshot:
 
 A publisher is the underlying infrastructure that publishes your artifacts and
 makes them accessible to other users in the Internet. The most common (and our
-recommended publisher) is [Sonatype](sonatype).
+recommended publisher) is **Sonatype**.
 
 **First**, read [How to set up sbt](Essential:-Setting-up-sbt.md).
 
@@ -53,11 +54,3 @@ those that need to run their own infrastructure in powerful machines.
 
 1. [How to release in Drone](Drone.md).
 1. [How to release in Travis](Travis.md).
-
-[travis]: https://travis-ci.org
-[drone]: https://github.com/drone/drone
-[bintray]: https://bintray.com
-[sonatype]: http://central.sonatype.org/
-[gitter]: https://gitter.im/scalacenter/sbt-release-early
-[newissue]: https://github.com/scalacenter/sbt-release-early/issues/new
-[readme]: https://github.com/scalacenter/sbt-release-early/blob/master/README.md
