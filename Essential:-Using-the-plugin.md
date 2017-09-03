@@ -14,7 +14,7 @@ To use the latest stable plugin version, add the following line to your
 
 ```scala
 // project/plugins.sbt
-addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.0.4")
+addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.1.0")
 ```
 
 If you want to depend on the latest or previous version or a concrete merge
