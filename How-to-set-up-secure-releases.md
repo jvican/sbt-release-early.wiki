@@ -17,7 +17,7 @@ common CI, make sure that it provides you a way to:
 
 1. Scope environment variables to concrete pipeline steps.
 1. Execute pipeline steps only for concrete events or branches.
-1. Sign the configuration files or isolate them from external non-contributor
+1. Sign the configuration files or isolate them from external non-contributor.
 
 Then, we recommend you get some inspiration from the existing guides and try to
 build your own secure steps to automate releases.
