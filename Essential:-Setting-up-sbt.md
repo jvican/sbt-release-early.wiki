@@ -26,20 +26,29 @@ inScope(ThisScope.copy(project = Select(Global)))(List(
 
 That is the bare minimum you need to have a working sbt build that publishes to your favorite repository.
 
+Before commiting these changes, you [need to set up the CI](How-to-set-up-your-CI.md).
+More information is available in all the guides of this wiki, have a look!
+
 #### Defaults
 
 The default configuration consists of keys that need to rarely change. The default `sbt-release-early`:
 
-* Uses Bintray as the underlying publisher. This may change in the future since Sonatype is recommended.
-* 
+* Releases on merge.
+* Releases on tag and synchronizes to Maven Central.
+* Uses your VCS information to fill in package's metadata.
+* Configures the version depending on your commit (via `sbt-dynver`).
+* Uses Bintray as the underlying publisher (may change since Sonatype is recommended).
 
-The defaults of the build are
-By default, it will publish to Bintray, though you can change it to publish to Sonatype by adding
-the following line to the previous list:
+If you want to try your setup with a random version locally, you can
+define `releaseEarlyEnableLocalReleases := true` in your projects so that local releases are enabled.
+This is **not recommended**.
+
+You can change the default publisher to Sonatype by adding the following line to the previous list
+(remember, scoped in `Global`):
 
 ```scala
 releaseEarlyWith := SonatypePublisher
 ```
 
-Before commiting these changes, you [need to set up the CI](How-to-set-up-your-CI.md).
-More information is available in all the guides of this wiki, have a look!
+For a more advanced configuration, you're welcome to ask in [the Gitter channel](https://github.com/scalacenter/sbt-release-early)
+or read the sources, which have been written to be easily hackable and readable.
