@@ -11,6 +11,7 @@ that help beginners and advanced users alike share their software.
 
 The installation steps are explained in the [Installation
 section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Using-the-plugin).
+**Read them before proceeding**.
 
 ### Ask questions
 
@@ -35,7 +36,9 @@ illustrated in this screenshot:
 
 A publisher is the underlying infrastructure that publishes your artifacts and
 makes them accessible to other users in the Internet. The most common (and our
-recommended publisher) is [Sonatype](sonatype), that is enabled by default.
+recommended publisher) is [Sonatype](sonatype).
+
+**First, read [How to set up sbt](Essential:-Setting-up-sbt.md)**.
 
 1. [How to release with Sonatype](How-to-release-with-Sonatype) \[**RECOMMENDED**\].
 1. [How to release with Bintray](How-to-release-with-Bintray).
@@ -45,6 +48,8 @@ recommended publisher) is [Sonatype](sonatype), that is enabled by default.
 You can use several CIs for your projects. The most common one in the Scala
 community is Travis, though there are other great alternatives like Drone for
 those that need to run their own infrastructure in powerful machines.
+
+**First, read [How to set up your CI](How-to-set-up-your-CI.md)**.
 
 1. [How to release in Drone](Drone.md).
 1. [How to release in Travis](Travis.md).
