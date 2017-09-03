@@ -15,6 +15,8 @@ the following properties:
    
 The idea is that both steps are isolated and that the build step has no access to credentials.
 Therefore, when setting up the credentials, you must scope them to the publish pipeline's image.
+Read the [Secret Guide](http://readme.drone.io/usage/secret-guide/) and remember to specify `--image`
+when adding the secrets. An example: `drone secret add --image=$MY_PUBLISHING_IMAGRE $MY_ORG_AND_REPO $SECRET_KEY $SECRET_VALUE`.
    
 Of course, you must not allow to run the CI if the configuration file is not properly signed by one
 of the core contributors. This is the default, and you must not change it.
