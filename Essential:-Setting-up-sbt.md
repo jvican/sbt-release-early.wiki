@@ -2,7 +2,7 @@
 
 ### Configure the build
 
-First, [you need to add the plugin to your build](Essential:-Using-the-plugin.md).
+First, [you need to add the plugin to your build](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Using-the-plugin).
 
 When you're done, you can copy-paste the following settings to your build. It's recommended that
 **they are scoped globally**, do not add them to every projects' settings if you don't like trouble.
