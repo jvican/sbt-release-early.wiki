@@ -45,7 +45,7 @@ keys (each one in an independent armored ASCII file). After that, make sure that
 
 1. You add them to your CI and they are readable so that the build can access them; and,
 1. Your build configuration correctly points to them via `pgpPublicRing` and `pgpSecretRing`.
-   More info in the [How to set up your CI](How-to-setup-your-CI.md) guide.
+   More info in the [How to set up your CI](How-to-set-up-your-CI.md) guide.
 
 | | DESCRIPTION |
 | -------------------- | ----------- |

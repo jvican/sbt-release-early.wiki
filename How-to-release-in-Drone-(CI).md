@@ -1,6 +1,6 @@
 ## Release with Drone CI
 
-Make sure you've read first [How to set up your CI](How-to-setup-your-CI.md) and the prelude of
+Make sure you've read first [How to set up your CI](How-to-set-up-your-CI.md) and the prelude of
 [How to set up secure releases in your CI](How-to-set-up-secure-releases.md).
 
 Setting up Drone in a secure fashion requires you to have two different pipeline steps with

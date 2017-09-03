@@ -40,3 +40,21 @@ After these manual steps, `releaseEarly` will do its job.  If gpg keys are
 accessible to the CI and `releaseEarlyEnableSyncToMaven` is true,
 synchronization to Maven Central will happen every time you execute
 `releaseEarly`.
+
+#### Disadvantages
+
+Bintray has several disadvantages:
+
+1. It requires an extra account.
+2. Synchronizing to Maven Central requires a Sonatype account and is done per package, meaning
+   that if you want to synchronize to Maven Central several packages you'll need to ask for
+   permissions for each one. This takes up some non-negligible time.
+3. You cannot synchronize sbt plugins to Maven Central because they do not support permissive layouts.
+   Related issues [here](https://github.com/sbt/sbt-bintray/pull/125) and
+   [here](https://github.com/sbt/sbt/issues/3410). The Bintray team has said that they will fix it
+   but it has not promised a timeline.
+4. Requires the setup of specific Bintray resolvers.
+
+
+Read up on [Sonatype's disadvantages](How-to-release-with-Sonatype.md) if you're interested to see how it fares.
+   
