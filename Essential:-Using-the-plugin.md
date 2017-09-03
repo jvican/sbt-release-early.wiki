@@ -3,23 +3,28 @@
 Please, make sure that you have read the [Requirements
 section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Requirements) before proceeding.
 
-## Installation [![Maven Central](https://img.shields.io/maven-central/v/ch.epfl.scala/sbt-release-early.svg)](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22sbt-release-early%22)
+## Installation
 
-The badge right next to the installation header tells you the latest published
-version. We always recommend installing stable versions, those that consist of
-only one major, minor and patch number.
+### Stable release
 
-To use the latest stable plugin version, add the following line to your
-`project/plugins.sbt` file:
+To find out what's the last available stable release, [check the tag releases in this repository](https://github.com/scalacenter/sbt-release-early/releases).
+The reason why we don't link to a Maven Central badge is because it does not correctly display the
+latest published version.
+
+To add the plugin to your build, add the following line to your `plugins.sbt` file:
 
 ```scala
-// project/plugins.sbt
+// defined in project/plugins.sbt
 addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.1.0")
 ```
 
-If you want to depend on the latest or previous version or a concrete merge
-commit, browse all the `sbt-release-early` releases in [this Maven Central
-link](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22sbt-release-early%22).
+### Latest on-merge release
+
+We always recommend installing stable versions, those that consist of only one major, minor and
+patch number. If you depend on a released on merge tag (like `1.1.0+7-3cf6b877`), you have no
+binary or source compatibility guarantee (though we are careful not to break anything).
+
+[These are](https://search.maven.org/#search|ga|1|a:"sbt-release-early") the last published versions to Maven Central.
 
 ## Dependencies
 
