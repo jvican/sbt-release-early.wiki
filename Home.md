@@ -39,7 +39,7 @@ A publisher is the underlying infrastructure that publishes your artifacts and
 makes them accessible to other users in the Internet. The most common (and our
 recommended publisher) is **Sonatype**.
 
-**First**, read [How to set up sbt](Essential:-Setting-up-sbt.md).
+**First, read [How to set up sbt](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Setting-up-sbt)**.
 
 1. [How to release with Sonatype](How-to-release-with-Sonatype) \[**RECOMMENDED**\].
 1. [How to release with Bintray](How-to-release-with-Bintray).
