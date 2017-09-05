@@ -15,7 +15,7 @@ To add the plugin to your build, add the following line to your `plugins.sbt` fi
 
 ```scala
 // defined in project/plugins.sbt
-addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.1.0")
+addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.1.1")
 ```
 
 ### Latest on-merge release
@@ -36,8 +36,7 @@ This plugin relies on the following sbt plugins:
 * [`sbt-sonatype`](https://github.com/sbt/sbt-sonatype), version `1.1`.
 
 If you already depend on them, remove them from your `plugins.sbt` file. The
-`addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.0.2")` line will bring
-them in automatically.
+`addSbtPlugin` line above will bring them in automatically.
 
 ## How to use it
 
