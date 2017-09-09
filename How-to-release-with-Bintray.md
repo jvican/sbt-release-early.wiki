@@ -56,5 +56,5 @@ Bintray has several disadvantages:
 4. Requires the setup of specific Bintray resolvers.
 
 
-Read up on [Sonatype's disadvantages](How-to-release-with-Sonatype.md) if you're interested to see how it fares.
+Read up on [[Sonatype's disadvantages|How-to-release-with-Sonatype#disadvantages]] if you're interested to see how it fares.
    
