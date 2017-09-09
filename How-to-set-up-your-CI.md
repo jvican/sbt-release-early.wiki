@@ -14,7 +14,7 @@ up on how to set up secure releases](How-to-set-up-secure-releases.md) before pr
 
 Remember that your Sonatype account has to be successfully set up. In particular, make sure that
 it has publishing rights to whatever organization or user's repository is publishing to.
-Double-check it by reading the [Bintry instructions](How-to-release-with-Bintray.md) and by
+Double-check it by reading the [Bintray instructions](How-to-release-with-Bintray.md) and by
 checking your account's profile settings. If you've successfully used this account before, ignore
 this step.
 
