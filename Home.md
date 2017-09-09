@@ -1,8 +1,7 @@
 Welcome to the sbt release Wiki! :tada:
 
 `sbt-release-early` is an opinionated plugin to release Scala software in sbt.
-If you're not familiar with the underlying philosophy, read [the philosophy
-section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Philosophy).
+If you're not familiar with the underlying philosophy, read [[the philosophy section|Essential:-Philosophy]].
 
 This wiki explains the steps to release your Scala projects for the most common
 CIs ([Travis](https://travis-ci.org), [Drone](https://github.com/drone/drone), ...)
@@ -10,8 +9,7 @@ and publishers ([Bintray](https://bintray.com), [Sonatype](http://central.sonaty
 The goal is to provide self-contained instructions that help beginners and advanced users
 alike share their software.
 
-The installation steps are explained in the [Installation
-section](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Using-the-plugin).
+The installation steps are explained in the [[Installation section|Essential:-Using-the-plugin]].
 **Read them before proceeding**.
 
 ### Ask questions
@@ -39,7 +37,7 @@ A publisher is the underlying infrastructure that publishes your artifacts and
 makes them accessible to other users in the Internet. The most common (and our
 recommended publisher) is **Sonatype**.
 
-**First, read [How to set up sbt](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Setting-up-sbt)**.
+**First, read [[How to set up sbt|Essential:-Setting-up-sbt]]**.
 
 1. [How to release with Sonatype](How-to-release-with-Sonatype) \[**RECOMMENDED**\].
 1. [How to release with Bintray](How-to-release-with-Bintray).
@@ -50,7 +48,7 @@ You can use several CIs for your projects. The most common one in the Scala
 community is Travis, though there are other great alternatives like Drone for
 those that need to run their own infrastructure in powerful machines.
 
-**First, read [How to set up your CI](How-to-set-up-your-CI.md)**.
+**First, read [[How to set up your CI]]**.
 
-1. [How to release in Drone](Drone.md).
-1. [How to release in Travis](Travis.md).
+1. [[How to release in Drone (CI)]].
+1. [[How to release in Travis (CI)]].
