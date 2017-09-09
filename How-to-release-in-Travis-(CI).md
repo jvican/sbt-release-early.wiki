@@ -15,7 +15,7 @@ Luckily Travis CI helps us out, by not making the encrypted environment variable
 
 As a reference, you may have a `.travis.yml` like:
 
-```
+```yaml
 sudo: false
 language: scala
 scala:
@@ -37,29 +37,30 @@ Now you'll need to perform the following tasks:
   * tar-gzip the files to be encoded: `tar cv -C travis -f travis/local.secrets.tar local.pubring.asc local.secring.asc`
   * encode the `secrets.tar` file: `travis encrypt-file travis/local.secrets.tar -o travis/secrets.tar.enc -p `. See https://docs.travis-ci.com/user/encrypting-files/#Encrypting-multiple-files for more details.
   * add the following lines at the end of your `.travis.yml` file. This will decrypt the archive and make the `local.pubring.asc` and `local.secring.asc` available to the travis build, but only when it is NOT building a pull request. 
-```
-before_install:
-- if [ $TRAVIS_PULL_REQUEST = 'false' ]; then
-    openssl aes-256-cbc -K $encrypted_474c3e42cec4_key -iv $encrypted_474c3e42cec4_iv -in travis/secrets.tar.enc -out travis/secrets.tar -d;
-    tar xv -C travis -f travis/secrets.tar;
-  fi
-```
+    ```yaml
+    before_install:
+    - if [ $TRAVIS_PULL_REQUEST = 'false' ]; then
+        openssl aes-256-cbc -K $encrypted_474c3e42cec4_key -iv $encrypted_474c3e42cec4_iv -in travis/secrets.tar.enc -out travis/secrets.tar -d;
+        tar xv -C travis -f travis/secrets.tar;
+      fi
+    ```
 * encrypt the PGP passphrase into `PGP_PASS` environment variable: `travis encrypt 'PGP_PASS=YourActualPgpPassphrase' --add`. The `--add` option will add the encrypted environment variable to your `.travis.yml` file. Also make sure to escape special characters as needed, check https://docs.travis-ci.com/user/encryption-keys/#Note-on-escaping-certain-symbols for more info.
 * depending on whether you're publishing to Bintray or Sonatype, you'll also need to encrypt the `BINTRAY_USERNAME` and `BINTRAY_PASS` or `SONATYPE_USER` and `SONATYPE_PASSWORD` environment variables, using the `travis encrypt` command. 
 * add an `after_success` step which calls the `releaseEarly` task of the plugin, but only when Travis is NOT building a pull-request:
-```
-after_success:
-- if [ $TRAVIS_PULL_REQUEST = 'false' ]; then sbt ++$TRAVIS_SCALA_VERSION releaseEarly;
-  fi
-```
+    ```yaml
+    after_success:
+    - if [ $TRAVIS_PULL_REQUEST = 'false' ]; then sbt ++$TRAVIS_SCALA_VERSION releaseEarly;
+      fi
+    ```
 * modify your build.sbt so that it knows the location of the unencrypted PGP keys:
-```
-pgpPublicRing := file("./travis/local.pubring.asc")
-pgpSecretRing := file("./travis/local.secring.asc")
-```
-
+    ```scala
+    pgpPublicRing := file("./travis/local.pubring.asc")
+    pgpSecretRing := file("./travis/local.secring.asc")
+    ```
+    
 After this you'll end up with a `.travis.yml` like this:
-```
+
+```yaml
 sudo: false
 language: scala
 scala:
@@ -83,4 +84,4 @@ before_install:
   fi
 ```
 
-* Finally add the encoded `travis/secrets.tar.enc` file to your repository and also commit the changes to your `build.sbt` and `.travis.yml`
+Finally add the encoded `travis/secrets.tar.enc` file to your repository and also commit the changes to your `build.sbt` and `.travis.yml`
