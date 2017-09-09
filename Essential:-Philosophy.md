@@ -27,7 +27,7 @@ tasks are easy to set up -- no need to resolve the latest version or scrap
 the library version from its sbt build.
 
 \* This assumes you won't ever delete a an already pushed tag. Don't make life more
-dangerous that what it already is.
+dangerous than what it already is.
 
 ### Version schema
 
