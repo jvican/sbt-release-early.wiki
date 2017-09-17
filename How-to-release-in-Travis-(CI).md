@@ -52,6 +52,11 @@ Now you'll need to perform the following tasks:
     - if [ $TRAVIS_PULL_REQUEST = 'false' ]; then sbt ++$TRAVIS_SCALA_VERSION releaseEarly;
       fi
     ```
+* enable Travis on git tags:
+   ```yaml
+   on:
+     tags: true
+   ```
 * modify your build.sbt so that it knows the location of the unencrypted PGP keys:
     ```scala
     pgpPublicRing := file("./travis/local.pubring.asc")
