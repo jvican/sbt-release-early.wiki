@@ -1,7 +1,7 @@
 ## Release with Travis CI
 
-Make sure you've read first [How to set up your CI](How-to-set-up-your-CI.md) and the prelude of
-[How to set up secure releases in your CI](How-to-set-up-secure-releases.md).
+Make sure you've read first [[How to set up your CI]] and the prelude of
+[[How to set up secure releases]].
 
 Setting up Travic CI in a secure fashion requires you to have two different build steps with
 the following properties:
@@ -27,7 +27,7 @@ jdk:
 ```
 
 Now you'll need to perform the following tasks:
-* generate PGP keys as described in [How to create a gpg key](How-to-create-a-gpg-key.md)
+* generate PGP keys as described in [[How to create a gpg key]].
 * encrypt the generated keys using the Travis CLI and add them to your project.
   *  First add `local.*` to your .gitignore file, because you don't want to accidentally add unencrypted files to the git repo.
   * create a `travis` directory inside your project: `mkdir travis`
