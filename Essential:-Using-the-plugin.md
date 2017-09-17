@@ -30,9 +30,9 @@ binary or source compatibility guarantee (though we are careful not to break any
 
 This plugin relies on the following sbt plugins:
 
-* [`sbt-dynver`](https://github.com/sbt/sbt-dynver), version `1.3.0`.
-* [`sbt-pgp`](https://github.com/sbt/sbt-pgp), version `1.0.0`.
-* [`sbt-bintray`](https://github.com/sbt/sbt-bintray), version `0.5.0`.
+* [`sbt-dynver`](https://github.com/sbt/sbt-dynver), version `2.0.0`.
+* [`sbt-pgp`](https://github.com/sbt/sbt-pgp), version `1.0.1`.
+* [`sbt-bintray`](https://github.com/sbt/sbt-bintray), version `0.5.1`.
 * [`sbt-sonatype`](https://github.com/sbt/sbt-sonatype), version `1.1`.
 
 If you already depend on them, remove them from your `plugins.sbt` file. The
