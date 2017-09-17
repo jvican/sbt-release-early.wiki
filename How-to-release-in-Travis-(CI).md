@@ -54,8 +54,9 @@ Now you'll need to perform the following tasks:
     ```
 * enable Travis on git tags:
    ```yaml
-   on:
-     tags: true
+   deploy:
+     on:
+       tags: true
    ```
 * modify your build.sbt so that it knows the location of the unencrypted PGP keys:
     ```scala
@@ -87,8 +88,9 @@ before_install:
     openssl aes-256-cbc -K $encrypted_xxxxx_key -iv $encrypted_xxxxx_iv -in travis/secrets.tar.enc -out travis/secrets.tar -d;
     tar xv -C travis -f travis/secrets.tar;
   fi
-on:
-  tags: true
+deploy:
+  on:
+    tags: true
 ```
 
 Finally add the encoded `travis/secrets.tar.enc` file to your repository and also commit the changes to your `build.sbt` and `.travis.yml`
