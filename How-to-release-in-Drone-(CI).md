@@ -54,3 +54,8 @@ Then, your publish pipeline has to look like this:
       # This is typically `sbt releaseEarly`
       - $YOUR_SBT_COMMAND_FOR_PUBLISHING_ONLY
 ```
+
+### Release on tag
+
+To make sure that when you push a tag a release is cut, you must enable
+"release on tag" from the Settings tab in Drone's UI of your repository.
