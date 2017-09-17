@@ -20,8 +20,8 @@ this step.
 
 | ENVIRONMENT VARIABLE | DESCRIPTION |
 | -------------------- | ----------- |
-| `BINTRAY_USERNAME` | The username of your bintray account. |
-| `BINTRAY_PASSWORD` | The password of your bintray account. |
+| `BINTRAY_USER` | The username of your bintray account. |
+| `BINTRAY_PASS` | The password of your bintray account. |
 
 Remember that you need to opt in to publish to Maven Central via Bintray's UI. Read up on the
 [[Bintray instructions|How-to-release-with-Bintray]] if you don't know how to do so.
