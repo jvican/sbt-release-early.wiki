@@ -45,7 +45,7 @@ Now you'll need to perform the following tasks:
       fi
     ```
 * encrypt the PGP passphrase into `PGP_PASS` environment variable: `travis encrypt 'PGP_PASS=YourActualPgpPassphrase' --add`. The `--add` option will add the encrypted environment variable to your `.travis.yml` file. Also make sure to escape special characters as needed, check https://docs.travis-ci.com/user/encryption-keys/#Note-on-escaping-certain-symbols for more info.
-* depending on whether you're publishing to Bintray or Sonatype, you'll also need to encrypt the `BINTRAY_USERNAME` and `BINTRAY_PASS` or `SONATYPE_USER` and `SONATYPE_PASSWORD` environment variables, using the `travis encrypt` command. 
+* depending on whether you're publishing to Bintray or Sonatype, you'll also need to encrypt the `BINTRAY_USER` and `BINTRAY_PASS` or `SONATYPE_USER` and `SONATYPE_PASSWORD` environment variables, using the `travis encrypt` command. 
 * add an `after_success` step which calls the `releaseEarly` task of the plugin, but only when Travis is NOT building a pull-request:
     ```yaml
     after_success:
