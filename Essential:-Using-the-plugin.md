@@ -15,7 +15,7 @@ To add the plugin to your build, add the following line to your `plugins.sbt` fi
 
 ```scala
 // defined in project/plugins.sbt
-addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.1.1")
+addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.2.0")
 ```
 
 ### Latest on-merge release
