@@ -26,7 +26,7 @@ The repository revision history becomes the ultimate truth and build-related
 tasks are easy to set up -- no need to resolve the latest version or scrap
 the library version from its sbt build.
 
-\* This assumes you won't ever delete a an already pushed tag. Don't make life more
+\* This assumes you won't ever delete an already pushed tag. Don't make life more
 dangerous than what it already is.
 
 ### Version schema
