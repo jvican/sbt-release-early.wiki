@@ -15,7 +15,7 @@ inScope(ThisScope.copy(project = Select(Global)))(List(
     scmInfo := Some(
       ScmInfo(url(s"https://github.com/$ORG/$PROJECT"),
               "scm:git:git@github.com:$ORG/$PROJECT.git")),
-    developers := List(Developer("$HANDLE", "$NAME", "$EMAIL", "$YOUR_WEBSITE")),
+    developers := List(Developer("$HANDLE", "$NAME", "$EMAIL", url("$YOUR_WEBSITE"))),
     // Necessary to publish for our Drone CI -- read CI setup guides
     pgpPublicRing := file("/keys/.gnupg/pubring.asc"),
     pgpSecretRing := file("/keys/.gnupg/secring.asc"),
