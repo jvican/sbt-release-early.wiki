@@ -1,5 +1,5 @@
 **`sbt-release-early`** is an **opinionated** plugin to **release** Scala software in sbt.
-It provides an automatic way to release artifacts on merge and via git tags, and automates all
+It provides an automatic way to publish artifacts on merge and via git tags, and automates all
 the necessary steps to make releasing easy.
 
 To learn about the plugin, **start with** [[the philosophy and installation section|Essential:-Installation]].
