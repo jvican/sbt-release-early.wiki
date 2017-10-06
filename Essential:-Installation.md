@@ -104,7 +104,7 @@ that, we've focused on **simplicity** and **extensibility**. That's why we've re
 * `sbt-release-early` abstracts over whichever publisher you want to release to. `sbt-release`
   forces you to change the underlying publish sbt plugins by hand every time.
 * `sbt-release-early` has an opinionated handling of versions (delegating in `sbt-dynver`).
-* `sbt-release-early` is actively maintained by the Scala Center and some excellent contributors.
+* `sbt-release-early` is actively maintained by the Scala Center and excellent external contributors.
   `sbt-release` is rarely updated.
   
 #### Disadvantages over `sbt-release`
