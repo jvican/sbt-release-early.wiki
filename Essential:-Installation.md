@@ -72,7 +72,7 @@ The use of snapshots is no longer justified with `sbt-release-early` and sbt plu
 versions from git invariants.  `sbt-release-early` keeps your builds **faster
 and more reproducible**.
 
-## Differences with `sbt-release`
+### Differences with `sbt-release`
 
 I already use `sbt-release`, a popular plugin to create my own release pipeline. Why should I use
 `sbt-release-early` instead? Why have you spent time in this release plugin?
