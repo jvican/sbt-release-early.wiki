@@ -146,7 +146,7 @@ addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.2.0")
 
 To find out what's the last available stable release, [check the tag releases in this repository](https://github.com/scalacenter/sbt-release-early/releases).
 
-### Depend on an on-merge release
+### Depend on a pull-request or unreleased change
 
 [These are](https://search.maven.org/#search|ga|1|a:"sbt-release-early") the last published versions to Maven Central.
 
