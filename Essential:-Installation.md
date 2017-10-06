@@ -77,14 +77,24 @@ and more reproducible**.
 > I already use the popular `sbt-release` plugin to create my own release pipeline. Why should I use
 `sbt-release-early` instead? Why have you spent time in this release plugin?
 
-`sbt-release` makes ad-hoc design decisions that complicate their understanding, require longer time
-to master and are difficult to maintain. These decisions also make it complex to add more features.
+In my view, `sbt-release` makes ad-hoc design decisions that:
+
+* Complicate its use and understanding;
+* Require longer time to master; and,
+* Makes it difficult to maintain and add more feature.
+
+We've created `sbt-release-early` to become the de-facto releasing plugin in the sbt community. For
+that, we've focused on **simplicity** and **extensibility**. That's why we've redesigned releasing
+in sbt compared to `sbt-release`.
+
+#### Advantages over `sbt-release`
 
 * `sbt-release-early` can be invoked only for concrete projects and aggregation works out of the box.
 * `sbt-release-early` is easier to learn and customize. It reuses the task graph and does not require
   an ad-hoc dsl to specify the release pipeline. This alone eases the learning curve considerably.
   * Do you want to run a task after `publish`? Use `dependsOn`.
   * Do you want to run a task before `publish`? Use `triggeredBy`.
+  * Do you want to change one pipeline step? No need to copy-paste all the `sbt-release` default steps.
 * `sbt-release-early` is only about releasing. `sbt-release` tries to create a release pipeline that
   aggregates lots of complicated steps (running tests, reading git tags, et cetera).
   Some drawbacks that come to mind:
@@ -94,11 +104,13 @@ to master and are difficult to maintain. These decisions also make it complex to
   towards local releases (requiring users' input on several release steps).
 * `sbt-release-early` abstracts over whichever publisher you want to release to. `sbt-release`
   forces you to change the underlying publish sbt plugins by hand every time.
+* `sbt-release-early` has an opinionated handling of versions (delegating in `sbt-dynver`).
 * `sbt-release-early` is actively maintained by the Scala Center and some excellent contributors.
   `sbt-release` is rarely updated.
   
-We've created `sbt-release-early` to become the de-facto releasing plugin in the sbt community.
-If you like simplicity and extensibility, give it a try.
+#### Disadvantages over `sbt-release`
+
+* `sbt-release-early` cannot suggest a version. The version is always set from the VCS environment.
 
 # Requirements
 
