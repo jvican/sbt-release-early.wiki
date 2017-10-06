@@ -1,9 +1,10 @@
 # Index
 
-1. [Motivation](#motivation): First time here? Understand what `sbt-release-early` solves.
+1. [Motivation](#motivation): First time here? Understand what `sbt-release-early` does and how.
 1. [Requirements](#requirements): Wanna install? Make sure your system is set up.
-1. [Installation](#installation): You know everything and just want to install it.
-1. [Use](#use): Clear instructions to use the plugin.
+1. [Installation](#installation): You know everything and just want to install it? Come here.
+1. [Use](#use): Check instructions on how to use the plugin.
+1. [[Configuration|Essential:-Configuration]]: click on the link, you're on the wrong page.
 
 # Motivation
 
