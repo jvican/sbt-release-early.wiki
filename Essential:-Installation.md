@@ -103,7 +103,8 @@ that, we've focused on **simplicity** and **extensibility**. That's why we've re
   towards local releases (requiring users' input on several release steps).
 * `sbt-release-early` abstracts over whichever publisher you want to release to. `sbt-release`
   forces you to change the underlying publish sbt plugins by hand every time.
-* `sbt-release-early` has an opinionated handling of versions (delegating in `sbt-dynver`).
+* `sbt-release-early` has an opinionated handling of versions (delegating in `sbt-dynver`), `sbt-release`
+  relies heavily on `-SNAPSHOT`s and forces users to set the versions in an sbt file.
 * `sbt-release-early` is actively maintained by the Scala Center and excellent external contributors.
   `sbt-release` is rarely updated.
   
