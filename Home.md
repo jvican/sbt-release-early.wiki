@@ -50,7 +50,5 @@ explained, you're encouraged to fix it yourself and make the experience of
 reading the docs better for newcomers. Just click on the **Edit** button as
 illustrated in this screenshot:
 
-<div style="width=60%">
 ![Image showing where to edit this wiki](edit-scalacenter-wiki.png)
-</div>
 
