@@ -74,7 +74,7 @@ and more reproducible**.
 
 ### Differences with `sbt-release`
 
-I already use `sbt-release`, a popular plugin to create my own release pipeline. Why should I use
+> I already use the popular `sbt-release` plugin to create my own release pipeline. Why should I use
 `sbt-release-early` instead? Why have you spent time in this release plugin?
 
 `sbt-release` makes ad-hoc design decisions that complicate their understanding, require longer time
