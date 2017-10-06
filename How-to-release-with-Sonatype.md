@@ -69,4 +69,4 @@ If you'd like this to change, please give a thumbs up to each of those issues an
 know that this poses a problem to you. It does not end the world though. IMO, Sonatype is still
 superior than Bintray for most of the cases.
 
-Read up on [[Bintray's disadvantages|How to release with Bintray]] if you're interested to see how it fares.
+Read up on [[Bintray's disadvantages|How to release with Bintray#disadvantages]] if you're interested to see how it fares.
