@@ -36,8 +36,8 @@ The repository revision history becomes the ultimate truth and build-related
 tasks are easy to set up -- no need to resolve the latest version or scrap
 the library version from its sbt build.
 
-\* This assumes you won't ever delete an already pushed tag. Don't make life more
-dangerous than what it already is.
+> \* Note that the tag uniqueness property only holds if you don't delete an already
+> pushed tag. This is so bad practice that we assume people are sensible and don't do it.
 
 ### Version schema
 
