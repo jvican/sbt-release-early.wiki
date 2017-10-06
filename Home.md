@@ -3,7 +3,7 @@ It provides an automatic way to release artifacts on merge and via git tags, and
 the necessary steps to make releasing easy.
 
 To learn about the plugin, **start with** [[the philosophy and installation section|Essential:-Installation]].
-Then, move on to the [[Howto guides|How To guides]]. They explain the steps to release your Scala
+Then, move on to the [Howto guides](#how-to-guides). They explain the steps to release your Scala
 projects for the most common CIs ([Travis](https://travis-ci.org), [Drone](https://github.com/drone/drone), ...)
 and publishers ([Bintray](https://bintray.com), [Sonatype](http://central.sonatype.org/), ...).
 
