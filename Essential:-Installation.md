@@ -1,5 +1,10 @@
 # Index
 
+1. [Motivation](#motivation): First time here? Understand what `sbt-release-early` solves.
+1. [Requirements](#requirements): Wanna install? Make sure your system is set up.
+1. [Installation](#installation): You know everything and just want to install it.
+1. [Use](#use): Clear instructions to use the plugin.
+
 # Motivation
 
 ## In a nutshell
@@ -78,6 +83,18 @@ Don't you fulfill these requirements?
 1. Make git executable ([for all the platforms](https://www.java.com/en/download/help/path.xml)).
 1. Read the [guide to create and publish your own gpg key](How-to-create-a-gpg-key).
 
+## Dependencies
+
+This plugin depends on the following sbt plugins:
+
+* [`sbt-dynver`](https://github.com/sbt/sbt-dynver), version `2.0.0`.
+* [`sbt-pgp`](https://github.com/sbt/sbt-pgp), version `1.0.1`.
+* [`sbt-bintray`](https://github.com/sbt/sbt-bintray), version `0.5.1`.
+* [`sbt-sonatype`](https://github.com/sbt/sbt-sonatype), version `1.1`.
+
+If you already depend on them, remove them from your `plugins.sbt` file. The
+`addSbtPlugin` line above will bring them in automatically.
+
 # Installation
 
 Add the plugin to your build with:
@@ -88,8 +105,6 @@ addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "1.2.0")
 ```
 
 To find out what's the last available stable release, [check the tag releases in this repository](https://github.com/scalacenter/sbt-release-early/releases).
-The reason why we don't link to a Maven Central badge is because it does not correctly display the
-latest published version.
 
 ### Depend on an on-merge release
 
@@ -98,22 +113,10 @@ latest published version.
 Note that on-merge releases have no binary or source compatibility guarantees. They include changes
 that have been merged from pull requests and had not yet been as scrutinized as possible.
 
-## Dependencies
-
-This plugin relies on the following sbt plugins:
-
-* [`sbt-dynver`](https://github.com/sbt/sbt-dynver), version `2.0.0`.
-* [`sbt-pgp`](https://github.com/sbt/sbt-pgp), version `1.0.1`.
-* [`sbt-bintray`](https://github.com/sbt/sbt-bintray), version `0.5.1`.
-* [`sbt-sonatype`](https://github.com/sbt/sbt-sonatype), version `1.1`.
-
-If you already depend on them, remove them from your `plugins.sbt` file. The
-`addSbtPlugin` line above will bring them in automatically.
-
-## How to use it
+# Use
 
 1. Make sure you fulfill all the requirements.
 1. Make sure you understand what the plugin does and how.
-1. Make sure your sbt build is set up correctly.
-1. Make sure your CI server is ready (read the guides on the sidebar).
+1. Make sure your sbt build is set up correctly (by reading the [[Configuration|Essential:-Configuration]]).
+1. Make sure your CI server is ready (by reading the How To's on the sidebar).
 1. Run `sbt releaseEarly` in your CI and have fun.

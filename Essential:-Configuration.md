@@ -1,15 +1,12 @@
-## Set up your build to use `sbt-release-early`
+## Configure `sbt-release-early`
 
-### Configure the build
+[[Install the plugin|Essential:-Configuration]] first.
 
-First, [you need to add the plugin to your build](https://github.com/scalacenter/sbt-release-early/wiki/Essential:-Using-the-plugin).
-
-When you're done, you can copy-paste the following settings to your build. It's recommended that
-**they are scoped globally**, do not add them to every projects' settings if you don't like trouble.
+Done? Alright, let's configure the plugin. Copy-paste the following settings to your `build.sbt`.
 
 ```scala
 inScope(ThisScope.copy(project = Global))(List(
-    // These are normal sbt settings to configure for release
+    // These are normal sbt settings to configure for release, skip if already defined
     licenses := Seq("YOUR_LICENSE" -> url("http://opensource.org/licenses/YOUR_LICENSE")),
     homepage := Some(url("https://github.com/$ORG/$PROJECT")),
     developers := List(Developer("$HANDLE", "$NAME", "$EMAIL", url("$YOUR_WEBSITE"))),
@@ -20,10 +17,22 @@ inScope(ThisScope.copy(project = Global))(List(
 ))
 ```
 
-That is the bare minimum you need to have a working sbt build that publishes to your favorite repository.
+By having a closer look, we observe that:
 
-Before commiting these changes, you [need to set up the CI](How-to-set-up-your-CI.md).
-More information is available in all the guides of this wiki, have a look!
+* These settings **are scoped globally** because they are not project-dependent.
+* **Only `pgpPublicRing`, `pgpSecretRing` and `releaseEarlyWith`** are specific to this plugin.
+* The settings `licenses`, `homepage` and `developers` are common sbt settings.
+
+That is the bare minimum you need to have a working sbt build that publishes to your favorite
+repository. Let's dive into the specific settings you need to define:
+
+1. `releaseEarlyWith`: the setting that defines the publisher to use.
+1. `pgpPublicRing`: The gpg setting that tells `sbt-release-early` where to find your public key.
+1. `pgpSecretRing`: The gpg setting that tells `sbt-release-early` where to find your secret key.
+
+You're done with the basic configuration of the plugin. Before commiting these changes,
+you [need to set up the CI](How-to-set-up-your-CI.md). For that, have a look at the How To guides
+in the right sidebar.
 
 #### Defaults
 
