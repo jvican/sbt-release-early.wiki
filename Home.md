@@ -48,11 +48,13 @@ Do you have any questions about these docs or the plugin?
 
 ### Fix the docs
 
-These docs are maintained by the community. If you find a typo, think that a
-section lacks detail, or believe that one part of the software is not properly
-explained, you're encouraged to fix it yourself and make the experience of
-reading the docs better for newcomers. Just click on the **Edit** button as
-illustrated in this screenshot:
+These docs are open and maintained by the community.
+
+If you find a typo, think that a section lacks detail, or believe that one part of the software
+is not properly explained, fix it yourself and make the experience of reading the docs better
+for the next to arrive here.
+
+All you need to do is click on the **Edit** button and save the changes:
 
 ![Image showing where to edit this wiki](edit-scalacenter-wiki.png)
 
