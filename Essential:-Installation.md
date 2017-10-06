@@ -27,7 +27,7 @@ While some projects decide to declare versions in sbt files, `sbt-release-early`
 derives the versions of your project from your git tags. This has several benefits:
 
 1. Reproducibility.
-2. Tag uniqueness. Git prevents you from trying to release a version twice by mistake.*
+2. Tag uniqueness. Git prevents you from trying to release a version twice by mistake.
 3. No need to push commits to bump up the versions of your projects.
 4. The tag history shows all the released versions over the time of a project.
 
@@ -36,7 +36,7 @@ The repository revision history becomes the ultimate truth and build-related
 tasks are easy to set up -- no need to resolve the latest version or scrap
 the library version from its sbt build.
 
-> \* Note that the tag uniqueness property only holds if you don't delete an already
+> Note that the tag uniqueness property only holds if you don't delete an already
 > pushed tag. This is so bad practice that we assume people are sensible and don't do it.
 
 ### Version schema
@@ -71,6 +71,34 @@ The use of snapshots is no longer justified with `sbt-release-early` and sbt plu
 [sbt-dynver](https://github.com/dwijnand/sbt-dynver) that derive automatic
 versions from git invariants.  `sbt-release-early` keeps your builds **faster
 and more reproducible**.
+
+## Differences with `sbt-release`
+
+I already use `sbt-release`, a popular plugin to create my own release pipeline. Why should I use
+`sbt-release-early` instead? Why have you spent time in this release plugin?
+
+`sbt-release` makes ad-hoc design decisions that complicate their understanding, require longer time
+to master and are difficult to maintain. These decisions also make it complex to add more features.
+
+* `sbt-release-early` can be invoked only for concrete projects and aggregation works out of the box.
+* `sbt-release-early` is easier to learn and customize. It reuses the task graph and does not require
+  an ad-hoc dsl to specify the release pipeline. This alone eases the learning curve considerably.
+  * Do you want to run a task after `publish`? Use `dependsOn`.
+  * Do you want to run a task before `publish`? Use `triggeredBy`.
+* `sbt-release-early` is only about releasing. `sbt-release` tries to create a release pipeline that
+  aggregates lots of complicated steps (running tests, reading git tags, et cetera).
+  Some drawbacks that come to mind:
+  * You cannot reuse your release pipeline without waiting for all these steps to finish.
+  * Running tests is insecure in CI servers.
+* `sbt-release-early` encourages remote releases in CI servers, while `sbt-release`'s design is biased
+  towards local releases (requiring users' input on several release steps).
+* `sbt-release-early` abstracts over whichever publisher you want to release to. `sbt-release`
+  forces you to change the underlying publish sbt plugins by hand every time.
+* `sbt-release-early` is actively maintained by the Scala Center and some excellent contributors.
+  `sbt-release` is rarely updated.
+  
+We've created `sbt-release-early` to become the de-facto releasing plugin in the sbt community.
+If you like simplicity and extensibility, give it a try.
 
 # Requirements
 
