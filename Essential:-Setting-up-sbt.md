@@ -9,18 +9,14 @@ When you're done, you can copy-paste the following settings to your build. It's 
 
 ```scala
 inScope(ThisScope.copy(project = Select(Global)))(List(
-    licenses := Seq(
-      "YOUR_LICENSE" -> url("http://opensource.org/licenses/YOUR_LICENSE")),
+    // These are normal sbt settings to configure for release
+    licenses := Seq("YOUR_LICENSE" -> url("http://opensource.org/licenses/YOUR_LICENSE")),
     homepage := Some(url(s"https://github.com/$ORG/$PROJECT")),
-    scmInfo := Some(
-      ScmInfo(url(s"https://github.com/$ORG/$PROJECT"),
-              "scm:git:git@github.com:$ORG/$PROJECT.git")),
     developers := List(Developer("$HANDLE", "$NAME", "$EMAIL", url("$YOUR_WEBSITE"))),
-    // Necessary to publish for our Drone CI -- read CI setup guides
+    // These are the sbt-release-early settings to configure
     pgpPublicRing := file("/keys/.gnupg/pubring.asc"),
     pgpSecretRing := file("/keys/.gnupg/secring.asc"),
-    // This is a default, but it's always better to make it explicit
-    releaseEarlyWith := BintrayPublisher
+    releaseEarlyWith := BintrayPublisher // this is the default
 ))
 ```
 
