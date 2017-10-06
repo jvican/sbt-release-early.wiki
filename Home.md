@@ -41,10 +41,8 @@ Do you want to cover another CI server? [Do it](#fix-the-docs).
 
 ### Help!
 
-Do you have any questions about these docs or the plugin?
-
-1. Ask in [our Gitter channel](https://gitter.im/scalacenter/sbt-release-early); or
-1. [Open a detailed ticket](https://github.com/scalacenter/sbt-release-early/issues/new).
+1. [Ask in our Gitter channel](https://gitter.im/scalacenter/sbt-release-early).
+1. [Open a ticket in our issue tracker](https://github.com/scalacenter/sbt-release-early/issues/new).
 
 ### Fix the docs
 
