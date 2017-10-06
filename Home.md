@@ -1,16 +1,14 @@
-:tada: **Welcome to the sbt release Wiki!** :tada: 
-
-`sbt-release-early` is an opinionated plugin to release Scala software in sbt.
+**`sbt-release-early`** is an **opinionated** plugin to **release** Scala software in sbt.
+It provides an automatic way to release artifacts on merge and via git tags, and automates all
+the necessary steps to make releasing easy.
 
 **Start with** the philosophy and installation section [[right away|Essential:-Installation]].
-
-### What you can find here
 
 These docs explain the steps to release your Scala projects for the most common
 CIs ([Travis](https://travis-ci.org), [Drone](https://github.com/drone/drone), ...)
 and publishers ([Bintray](https://bintray.com), [Sonatype](http://central.sonatype.org/), ...).
 
-## Howto's
+## How To guides
 
 ### Publishers
 
