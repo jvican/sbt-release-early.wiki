@@ -17,16 +17,16 @@ inScope(ThisScope.copy(project = Global))(List(
 ))
 ```
 
-By having a closer look, we observe that:
+Let's have a closer look at the previous snippet:
 
-* These settings **are scoped globally** because they are not project-dependent.
+* All settings **are scoped globally** because they are not project-dependent.
 * **Only `pgpPublicRing`, `pgpSecretRing` and `releaseEarlyWith`** are specific to this plugin.
 * The settings `licenses`, `homepage` and `developers` are common sbt settings.
 
 That is the bare minimum you need to have a working sbt build that publishes to your favorite
 repository. Let's dive into the specific settings you need to define:
 
-1. `releaseEarlyWith`: the setting that defines the publisher to use.
+1. `releaseEarlyWith`: the setting that defines the publisher that `releaseEarly` uses.
 1. `pgpPublicRing`: The gpg setting that tells `sbt-release-early` where to find your public key.
 1. `pgpSecretRing`: The gpg setting that tells `sbt-release-early` where to find your secret key.
 
