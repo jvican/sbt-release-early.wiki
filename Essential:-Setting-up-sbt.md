@@ -8,10 +8,10 @@ When you're done, you can copy-paste the following settings to your build. It's 
 **they are scoped globally**, do not add them to every projects' settings if you don't like trouble.
 
 ```scala
-inScope(ThisScope.copy(project = Select(Global)))(List(
+inScope(ThisScope.copy(project = Global))(List(
     // These are normal sbt settings to configure for release
     licenses := Seq("YOUR_LICENSE" -> url("http://opensource.org/licenses/YOUR_LICENSE")),
-    homepage := Some(url(s"https://github.com/$ORG/$PROJECT")),
+    homepage := Some(url("https://github.com/$ORG/$PROJECT")),
     developers := List(Developer("$HANDLE", "$NAME", "$EMAIL", url("$YOUR_WEBSITE"))),
     // These are the sbt-release-early settings to configure
     pgpPublicRing := file("/keys/.gnupg/pubring.asc"),
