@@ -81,7 +81,7 @@ In my view, `sbt-release` makes ad-hoc design decisions that:
 
 * Complicate its use and understanding;
 * Require longer time to master; and,
-* Makes it difficult to maintain and add more feature.
+* Hamper maintenance and addition of new features.
 
 We've created `sbt-release-early` to become the de-facto releasing plugin in the sbt community. For
 that, we've focused on **simplicity** and **extensibility**. That's why we've redesigned releasing
