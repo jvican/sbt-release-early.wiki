@@ -40,7 +40,7 @@ to remove `in Global` from the previous line line: `releaseEarlyWith := Sonatype
 
 #### Set up the CI with the credentials
 
-Check the tutorial in [How to set up your CI](How-to-set-up-your-CI.md).
+Check the tutorial in [[How to set up your CI]].
 
 ### Meta info
 
@@ -69,4 +69,4 @@ If you'd like this to change, please give a thumbs up to each of those issues an
 know that this poses a problem to you. It does not end the world though. IMO, Sonatype is still
 superior than Bintray for most of the cases.
 
-Read up on [Bintray's disadvantages](How-to-release-with-Bintray.md) if you're interested to see how it fares.
+Read up on [Bintray's disadvantages](#how-to-release-with-bintray) if you're interested to see how it fares.
