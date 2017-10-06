@@ -31,7 +31,7 @@ The default configuration consists of keys that need to rarely change. The defau
 
 * Releases on merge.
 * Releases on tag and synchronizes to Maven Central.
-* Uses your VCS information to fill in package's metadata.
+* Uses your VCS information to fill in package's metadata (`scmInfo`).
 * Configures the version depending on your commit (via `sbt-dynver`).
 * Uses Bintray as the underlying publisher (may change since Sonatype is recommended).
 
