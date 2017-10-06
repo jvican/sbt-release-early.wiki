@@ -10,17 +10,22 @@ and publishers ([Bintray](https://bintray.com), [Sonatype](http://central.sonaty
 
 ## How To guides
 
+**Before continuing, read [[How to install and configure the plugin|Essential:-Installation]]**.
+
+These guides assume that:
+* Users understand what this plugin is about and how it eases releasing.
+* Users have installed and configured the plugin in their build.
+
 ### Publishers
 
 A publisher is the underlying infrastructure that publishes your artifacts and
-makes them accessible to other users in the Internet.
+makes them accessible to other users in the Internet. In the Scala and Java communities,
+there are two important publishers --- Sonatype and Bintray.
 
-**Before continuing, read [[How to set up sbt|Essential:-Installation]]**.
+1. [[How to release with Sonatype]].
+1. [[How to release with Bintray]].
 
-Once you're done, check how to publish to a concrete publisher:
-
-1. [How to release with Sonatype](How-to-release-with-Sonatype) \[**RECOMMENDED**\].
-1. [How to release with Bintray](How-to-release-with-Bintray).
+Do you want to add a guide for another publisher? [Do it](#fix-the-docs).
 
 ### Continuous Integration (CIs)
 
@@ -28,12 +33,14 @@ You can use several CIs for your projects. The most common one in the Scala
 community is Travis, though there are other great alternatives like Drone for
 those that need to run their own infrastructure in powerful machines.
 
-**First, read [[How to set up your CI]]**.
+The following guides assume you've read **[[How to set up your CI]]**.
 
-1. [[How to release in Drone (CI)]].
 1. [[How to release in Travis (CI)]].
+1. [[How to release in Drone (CI)]].
 
-### Ask questions
+Do you want to cover another CI server? [Do it](#fix-the-docs).
+
+### Help!
 
 Do you have any questions about these docs or the plugin?
 
