@@ -89,6 +89,8 @@ that, we've focused on **simplicity** and **extensibility**. That's why we've re
 #### Advantages over `sbt-release`
 
 * `sbt-release-early` can be invoked only for concrete projects and aggregation works out of the box.
+  `sbt-release` has clunky support for aggregation and uses commands, which are global and cannot be
+  executed only for a project.
 * `sbt-release-early` is easier to learn and customize. It reuses the task graph and does not require
   an ad-hoc dsl to specify the release pipeline. This alone eases the learning curve considerably.
   * Do you want to run a task after `publish`? Use `dependsOn`.
