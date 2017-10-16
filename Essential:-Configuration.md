@@ -2,7 +2,11 @@
 
 [[Install the plugin|Essential:-Configuration]] first.
 
-Done? Alright, let's configure the plugin. Copy-paste the following settings to your `build.sbt`.
+Done? Alright, let's configure the plugin. Note that the following settings work with sbt 1.x
+and *may or may not work* for sbt 0.13.x. If you use 0.13.x, make sure you use 1.2.0 and ask
+questions in our Gitter channel.
+
+Copy-paste the following settings to your `build.sbt`.
 
 ```scala
 inScope(ThisScope.copy(project = Global))(List(
