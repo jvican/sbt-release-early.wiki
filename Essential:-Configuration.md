@@ -9,7 +9,7 @@ questions in our Gitter channel.
 Copy-paste the following settings to your `build.sbt`.
 
 ```scala
-inScope(ThisScope.copy(project = Global))(List(
+inScope(Scope.GlobalScope)(List(
     // These are normal sbt settings to configure for release, skip if already defined
     licenses := Seq("YOUR_LICENSE" -> url("http://opensource.org/licenses/YOUR_LICENSE")),
     homepage := Some(url("https://github.com/$ORG/$PROJECT")),
