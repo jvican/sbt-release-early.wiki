@@ -19,7 +19,7 @@ inScope(ThisScope.copy(project = Global))(List(
 
 Let's have a closer look at the previous snippet:
 
-* All settings **are scoped globally** because they are not project-dependent.
+* All settings **are scoped globally** because they are not project or build-dependent.
 * **Only `pgpPublicRing`, `pgpSecretRing` and `releaseEarlyWith`** are specific to this plugin.
 * The settings `licenses`, `homepage` and `developers` are common sbt settings.
 
