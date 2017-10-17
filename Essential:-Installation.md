@@ -107,6 +107,8 @@ that, we've focused on **simplicity** and **extensibility**. That's why we've re
   forces you to change the underlying publish sbt plugins by hand every time.
 * `sbt-release-early` has an opinionated handling of versions (delegating in `sbt-dynver`), `sbt-release`
   relies heavily on `-SNAPSHOT`s and forces users to set the versions in an sbt file.
+* `sbt-release-early` can be called directly from other plugins while `sbt-release` cannot without
+  using internal tricks to invoke commands from other tasks that slow down sbt.
 * `sbt-release-early` is actively maintained by the Scala Center and excellent external contributors.
   `sbt-release` is rarely updated.
   
