@@ -9,7 +9,7 @@ questions in our Gitter channel.
 Copy-paste the following settings to your `build.sbt`.
 
 ```scala
-inScope(Scope.GlobalScope)(List(
+inThisBuild(List(
     // These are normal sbt settings to configure for release, skip if already defined
     licenses := Seq("YOUR_LICENSE" -> url("http://opensource.org/licenses/YOUR_LICENSE")),
     homepage := Some(url("https://github.com/$ORG/$PROJECT")),
@@ -17,7 +17,7 @@ inScope(Scope.GlobalScope)(List(
     // These are the sbt-release-early settings to configure
     pgpPublicRing := file("/keys/.gnupg/pubring.asc"),
     pgpSecretRing := file("/keys/.gnupg/secring.asc"),
-    releaseEarlyWith := BintrayPublisher // this is the default
+    releaseEarlyWith := BintrayPublisher
 ))
 ```
 
