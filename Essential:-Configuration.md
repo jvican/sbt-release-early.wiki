@@ -1,6 +1,6 @@
 ## Configure `sbt-release-early`
 
-[[Install the plugin|Essential:-Configuration]] first.
+[[Install the plugin|Essential:-Installation]] first.
 
 Done? Alright, let's configure the plugin. Note that the following settings work with sbt 1.x
 and *may or may not work* for sbt 0.13.x. If you use 0.13.x, make sure you use 1.2.0 and ask
