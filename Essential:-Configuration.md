@@ -27,7 +27,7 @@ Let's have a closer look at the previous snippet:
 
 * All settings **are scoped globally** because they are not project or build-dependent.
 * **Only `pgpPublicRing`, `pgpSecretRing` and `releaseEarlyWith`** are specific to this plugin.
-* The settings `licenses`, `homepage` and `developers` are common sbt settings.
+* The settings `licenses`, `homepage`, `developers` and `scmInfo` are common sbt settings.
 
 That is the bare minimum you need to have a working sbt build that publishes to your favorite
 repository. Let's dive into the specific settings you need to define:
