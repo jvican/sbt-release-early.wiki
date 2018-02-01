@@ -149,7 +149,7 @@ Add the plugin to your build with:
 
 ```scala
 // defined in project/plugins.sbt
-addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "2.0.0")
+addSbtPlugin("ch.epfl.scala" % "sbt-release-early" % "2.1.0")
 ```
 
 To find out what's the last available stable release, [check the tag releases in this repository](https://github.com/scalacenter/sbt-release-early/releases).
