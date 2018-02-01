@@ -30,6 +30,7 @@ derives the versions of your project from your git tags. This has several benefi
 2. Tag uniqueness. Git prevents you from trying to release a version twice by mistake.
 3. No need to push commits to bump up the versions of your projects.
 4. The tag history shows all the released versions over the time of a project.
+5. You can avoid releasing artifacts that can be resolved from `resolvers`.
 
 These properties reduce the complexity of handling releases significantly.
 The repository revision history becomes the ultimate truth and build-related
@@ -111,6 +112,9 @@ that, we've focused on **simplicity** and **extensibility**. That's why we've re
   using internal tricks to invoke commands. These tricks slow down sbt.
 * `sbt-release-early` is actively maintained by the Scala Center and excellent external contributors.
   `sbt-release` is rarely updated.
+* `sbt-release-early` will not publish a project if an artifact of that project for the given version can
+  be resolved, because it assumes that it has already been released. `sbt-release` will try to release and
+  override the previous artifacts.
   
 #### Disadvantages over `sbt-release`
 
