@@ -48,17 +48,18 @@ The default configuration consists of keys that need to rarely change. The defau
 * Releases on tag and synchronizes to Maven Central.
 * Uses your VCS information to fill in package's metadata (`scmInfo`).
 * Configures the version depending on your commit (via `sbt-dynver`).
-* Uses Bintray as the underlying publisher (may change since Sonatype is recommended).
+* Uses Sonatype as the underlying publisher.
+* Does not release a project that has already been released (e.g. can be resolved).
 
 If you want to try your setup with a random version locally, you can
 define `releaseEarlyEnableLocalReleases := true` in your projects so that local releases are enabled.
 This is **not recommended**.
 
-You can change the default publisher to Sonatype by adding the following line to the previous list
+You can change the default publisher to Bintray by adding the following line to the previous list
 (remember, scoped in `Global`):
 
 ```scala
-releaseEarlyWith := SonatypePublisher
+releaseEarlyWith := BintrayPublisher
 ```
 
 For a more advanced configuration, you're welcome to ask in [the Gitter channel](https://github.com/scalacenter/sbt-release-early)
