@@ -53,7 +53,7 @@ The default configuration consists of keys that need to rarely change. The defau
 
 If you want to try your setup with a random version locally, you can
 define `releaseEarlyEnableLocalReleases := true` in your projects so that local releases are enabled.
-This is **not recommended**.
+This is **not recommended**, releases should happen in isolated environments like a CI.
 
 You can change the default publisher to Bintray by adding the following line to the previous list
 (remember, scoped in `Global`):
