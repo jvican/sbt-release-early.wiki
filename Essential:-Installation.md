@@ -73,6 +73,9 @@ The use of snapshots is no longer justified with `sbt-release-early` and sbt plu
 versions from git invariants.  `sbt-release-early` keeps your builds **faster
 and more reproducible**.
 
+The use of snapshots may be justified for local development, but should be prohibited at
+the moment it leaves the local workspace. `sbt-release-early` enables this use case.
+
 ### Differences with `sbt-release`
 
 > I already use the popular `sbt-release` plugin to create my own release pipeline. Why should I use
