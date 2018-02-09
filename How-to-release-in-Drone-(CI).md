@@ -59,3 +59,18 @@ Then, your publish pipeline has to look like this:
 
 To make sure that when you push a tag a release is cut, you must enable
 "release on tag" from the Settings tab in Drone's UI of your repository.
+
+Additionally, the Drone's default `clone` step doesn't fetch tags, so you
+will need to configure it explicitly.
+
+Example:
+
+```yaml
+clone:
+  git:
+    image: plugins/git
+    tags: true
+
+pipeline:
+  ...
+```
