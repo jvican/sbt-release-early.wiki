@@ -37,7 +37,7 @@ repository. Let's dive into the specific settings you need to define:
 1. `pgpSecretRing`: The gpg setting that tells `sbt-release-early` where to find your secret key.
 
 You're done with the basic configuration of the plugin. Before commiting these changes,
-you [need to set up the CI](How-to-set-up-your-CI.md). For that, have a look at the How To guides
+you [[need to set up the CI|How-to-set-up-your-CI]]. For that, have a look at the How To guides
 in the right sidebar.
 
 #### Defaults
