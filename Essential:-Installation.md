@@ -34,7 +34,7 @@ derives the versions of your project from your git tags. This has several benefi
 
 These properties reduce the complexity of handling releases significantly.
 The repository revision history becomes the ultimate truth and build-related
-tasks are easy to set up -- no need to resolve the latest version or scrap
+tasks are easy to set up -- no need to resolve the latest version or scrape
 the library version from its sbt build.
 
 > Note that the tag uniqueness property only holds if you don't delete an already
