@@ -14,7 +14,7 @@ inThisBuild(List(
     licenses := Seq("YOUR_LICENSE" -> url("http://opensource.org/licenses/YOUR_LICENSE")),
     homepage := Some(url("https://github.com/$ORG/$PROJECT")),
     developers := List(Developer("$HANDLE", "$NAME", "$EMAIL", url("$YOUR_WEBSITE"))),
-    scmInfo := Some(ScmInfo("$YOUR_REPO_URL", "scm:git:git@github.com:$YOUR_ORG/$YOUR_REPO_NAME.git")),
+    scmInfo := Some(ScmInfo(url("$YOUR_REPO_URL"), "scm:git:git@github.com:$YOUR_ORG/$YOUR_REPO_NAME.git")),
 
     // These are the sbt-release-early settings to configure
     pgpPublicRing := file("/keys/.gnupg/pubring.asc"),
