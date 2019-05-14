@@ -11,7 +11,7 @@ For that, it's important that you take the following precautions:
 1. Your publish step does as less work as possible (for example, no test execution). Test execution should happen in a previous, independent CI step.
 1. Your CI configuration files (like `.travis.yml`) are signed (e.g. no one can modify the environment variables).
 
-The [Travis](How-to-release-in-Travis) and [Drone](How-to-release-in-Drone)
+The [Travis](How-to-release-in-Travis-(CI)) and [Drone](How-to-release-in-Drone-(CI))
 guides explain how to release software in a secure fashion. If you use a less
 common CI, make sure that it provides you a way to:
 
