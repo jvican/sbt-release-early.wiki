@@ -42,7 +42,7 @@ If you're stuck, [this detailed manual](https://www.gnupg.org/gph/en/manual.html
 
 ### For Windows
 
-[Read this guide](https://ssd.eff.org/en/module/how-use-pgp-window://ssd.eff.org/en/module/how-use-pgp-windows) and
+[Read this guide](https://ssd.eff.org/en/module/how-use-pgp-windows) and
 export your public and secret keys to ASCII files `pubring.asc` and `secring.asc` respectively.
 
 ## Steps to publish your gpg key
