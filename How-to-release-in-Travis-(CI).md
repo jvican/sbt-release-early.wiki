@@ -3,7 +3,7 @@
 Make sure you've read first [[How to set up your CI]] and the prelude of
 [[How to set up secure releases]].
 
-Setting up Travic CI in a secure fashion requires you to have two different build steps with
+Setting up Travis CI in a secure fashion requires you to have two different build steps with
 the following properties:
 * Your build step is the `script` task where you run all tests.
 * Your publish step is the `after_success` task step where you only compile, package and publish.
