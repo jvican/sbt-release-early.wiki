@@ -89,3 +89,9 @@ before_install:
 ```
 
 Finally add the encoded `travis/secrets.tar.enc` file to your repository and also commit the changes to your `build.sbt` and `.travis.yml`
+
+## Troubleshooting
+
+If you try to use openssl on a pull request, it will fail with `iv undefined when decrypt file using openssl` because the encrypted environment variables are not available in pull requests
+
+If you install gpg keys using Windows, it will fail with `139709116544672:error:0606506D:digital envelope routines:EVP_DecryptFinal_ex:wrong final block length:evp_enc.c:532:` -- this is apparently a [known bug](https://github.com/travis-ci/travis-ci/issues/4746).  The only workaround is to use a Linux/MacOS machine to create and install keys.
