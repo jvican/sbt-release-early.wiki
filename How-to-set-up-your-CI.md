@@ -23,6 +23,8 @@ this step.
 | `BINTRAY_USER` | The username of your bintray account. |
 | `BINTRAY_PASS` | The API Key of your bintray account. |
 
+You should add these environment variables as [encrypted variables in .travis.yml](https://docs.travis-ci.com/user/environment-variables/#defining-encrypted-variables-in-travisyml), so they are not available to untrusted builds such as pull requests coming from another repository.
+
 Remember that you need to opt in to publish to Maven Central via Bintray's UI. Read up on the
 [[Bintray instructions|How-to-release-with-Bintray]] if you don't know how to do so.
 
