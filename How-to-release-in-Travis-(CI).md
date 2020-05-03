@@ -27,7 +27,7 @@ jdk:
 ```
 
 Now you'll need to perform the following tasks:
-* NOTE: this will not work on Windows -- you must do this with a Linux/MacOS based system.  See troubleshooting for details.
+* This **will not work on Windows** -- you must do this with a Linux/MacOS based system.  See troubleshooting for details.
 * generate PGP keys as described in [[How to create a gpg key]].
 * encrypt the generated keys using the Travis CLI and add them to your project.
   *  First add `local.*` to your .gitignore file, because you don't want to accidentally add unencrypted files to the git repo.
