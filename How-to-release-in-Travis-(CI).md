@@ -97,3 +97,9 @@ Finally add the encoded `travis/secrets.tar.enc` file to your repository and als
 If you try to use openssl on a pull request, it will fail with `iv undefined when decrypt file using openssl` because the encrypted environment variables are not available in pull requests
 
 If you install gpg keys using Windows, it will fail with `139709116544672:error:0606506D:digital envelope routines:EVP_DecryptFinal_ex:wrong final block length:evp_enc.c:532:` -- this is apparently a [known bug](https://github.com/travis-ci/travis-ci/issues/4746).  The only workaround is to use a Linux/MacOS machine to create and install keys.
+
+`travis encrypt-file` only works with one encrypted file, so you cannot run it repeatedly.  If you have multiple secrets, you must create an archive with all your encrypted secrets.
+
+If you have a secret key with spaces or [special characters](https://docs.travis-ci.com/user/encryption-keys/#note-on-escaping-certain-symbols) then those characters may need to be encoded.
+
+If you run `travis encrypt` multiple times against the same environment variable, it appends the environment variable setting rather than overwriting it, and the ordering of those settings is not defined.  This means that a prior value may be set even when "overridden" by the new value.  The safest thing to do is to remove all environment variables and add them again explicitly.
