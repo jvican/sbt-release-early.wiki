@@ -19,7 +19,7 @@ private email.
 ### For Unix systems (Linux / OSX / \*BSD)
 
 1. Create a directory to store your CI keys and `cd` into it: `mkdir ci-keys && cd ci-keys`.
-1. Generate your key with `gpg --homedir . --gen-key` and enter your details.
+1. Generate your key with `gpg --homedir . --gen-key` and enter your details.  You should avoid using special characters or spaces if you are deploying using Travis CI, as [escaping is necessary](https://docs.travis-ci.com/user/encryption-keys#note-on-escaping-certain-symbols).
 
 Now that you have created your key, let's get the ascii files that
 [sbt-pgp](https://github.com/sbt/sbt-pgp) will requires us later down the road.
@@ -44,6 +44,8 @@ If you're stuck, [this detailed manual](https://www.gnupg.org/gph/en/manual.html
 
 [Read this guide](https://ssd.eff.org/en/module/how-use-pgp-windows) and
 export your public and secret keys to ASCII files `pubring.asc` and `secring.asc` respectively.
+
+Note that in Travis CI, the travis gem will error out and may not be usable on Windows.
 
 ## Steps to publish your gpg key
 
