@@ -27,8 +27,7 @@ jdk:
 ```
 
 Now you'll need to perform the following tasks:
-* This **will not work on Windows** -- you must do this with a Linux/MacOS based system.  See troubleshooting for details.
-* generate PGP keys as described in [[How to create a gpg key]].
+
 * encrypt the generated keys using the Travis CLI and add them to your project.
   *  First add `local.*` to your .gitignore file, because you don't want to accidentally add unencrypted files to the git repo.
   * create a `travis` directory inside your project: `mkdir travis`
@@ -36,7 +35,9 @@ Now you'll need to perform the following tasks:
   * install travis client (if not installed yet): `gem install travis`
   * login to travis from command line: `travis login`
   * tar-gzip the files to be encoded: `tar cv -C travis -f travis/local.secrets.tar local.pubring.asc local.secring.asc`
-  * encode the `secrets.tar` file: `travis encrypt-file travis/local.secrets.tar -o travis/secrets.tar.enc -p `. See https://docs.travis-ci.com/user/encrypting-files/#Encrypting-multiple-files for more details.
+  * encode the `secrets.tar` file: `travis encrypt-file travis/local.secrets.tar -o travis/secrets.tar.enc -p `. See https://docs.travis-ci.com/user/encrypting-files/#Encrypting-multiple-files for more details.  
+    * The command line client only allows one file to be encrypted, so if you have other keys such as [ssh keys for ghpages](https://www.scala-sbt.org/sbt-site/publishing.html#publishing-to-github-pages-from-travis-ci) then you must include the archive with all the data.
+    * The command line client does [not work with Windows](https://docs.travis-ci.com/user/encrypting-files/#caveat).
   * add the following lines at the end of your `.travis.yml` file. This will decrypt the archive and make the `local.pubring.asc` and `local.secring.asc` available to the travis build, but only when it is NOT building a pull request. 
     ```yaml
     before_install:
